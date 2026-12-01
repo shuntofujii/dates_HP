@@ -3,3 +3,6 @@
 **/._*
 .AppleDouble
 Thumbs.db
+
+# Local Netlify folder
+.netlify
